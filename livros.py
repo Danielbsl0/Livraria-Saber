@@ -206,7 +206,6 @@ def cadastrar_livro():
 
 
 def listar_livros():
-    """Exibe os dados de todos os livros cadastrados."""
     livros = carregar_livros()
     if livros is None:
         return
@@ -221,7 +220,6 @@ def listar_livros():
 
 
 def alterar_livro():
-    """Altera os campos de um livro, mantendo os valores dos campos em branco."""
     livros = carregar_livros()
     if livros is None:
         return
@@ -325,7 +323,7 @@ def excluir_livro():
         print("Resposta inválida. Digite s para confirmar ou n para cancelar.")
 
 
-# Catálogo público
+
 def _pesquisar_catalogo(campo, descricao):
     livros = carregar_livros("Não foi possível carregar o catálogo")
     if livros is None:

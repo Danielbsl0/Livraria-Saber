@@ -266,7 +266,6 @@ def registrar_venda():
 
 
 def listar_historico_vendas():
-    """Exibe o histórico das vendas usando os dados registrados na operação."""
     vendas = _carregar_vendas()
     if vendas is None:
         return
